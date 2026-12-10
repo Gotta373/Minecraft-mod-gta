@@ -1,0 +1,8 @@
+{
+    "parent":  "maniaccity:block/furniture/template/bed",
+    "textures":  {
+                     "sheet":  "maniaccity:block/furniture/curtain_white",
+                     "blanket":  "maniaccity:block/furniture/fabric_navy",
+                     "wood":  "maniaccity:block/furniture/wood_walnut"
+                 }
+}

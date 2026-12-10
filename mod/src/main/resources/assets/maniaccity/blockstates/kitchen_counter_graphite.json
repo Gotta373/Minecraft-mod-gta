@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/kitchen_counter_graphite/kitchen_counter_graphite"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/kitchen_counter_graphite/kitchen_counter_graphite",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/kitchen_counter_graphite/kitchen_counter_graphite",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/kitchen_counter_graphite/kitchen_counter_graphite",
+                                         "y":  270
+                                     }
+                 }
+}

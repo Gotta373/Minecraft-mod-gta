@@ -1,0 +1,7 @@
+{
+    "parent":  "maniaccity:block/furniture/template/desk",
+    "textures":  {
+                     "cushion":  "maniaccity:block/furniture/cushion_beige",
+                     "wood":  "maniaccity:block/furniture/wood_oak"
+                 }
+}

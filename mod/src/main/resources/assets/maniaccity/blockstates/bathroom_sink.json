@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/bathroom_sink/bathroom_sink"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/bathroom_sink/bathroom_sink",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/bathroom_sink/bathroom_sink",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/bathroom_sink/bathroom_sink",
+                                         "y":  270
+                                     }
+                 }
+}

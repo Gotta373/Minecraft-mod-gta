@@ -1,0 +1,6 @@
+{
+    "parent":  "maniaccity:block/furniture/template/floor_lamp",
+    "textures":  {
+                     "metal":  "maniaccity:block/furniture/black_plastic"
+                 }
+}

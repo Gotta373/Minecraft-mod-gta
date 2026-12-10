@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "maniaccity:item/cap",
+  "layer1": "maniaccity:item/cap_overlay"
+ }
+}

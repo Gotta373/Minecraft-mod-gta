@@ -1,0 +1,64 @@
+{
+    "variants":  {
+                     "facing=north,shape=single":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_beige/sofa_single_beige"
+                                                   },
+                     "facing=north,shape=left":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_beige/sofa_left_beige"
+                                                 },
+                     "facing=north,shape=middle":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_beige/sofa_middle_beige"
+                                                   },
+                     "facing=north,shape=right":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_beige/sofa_right_beige"
+                                                  },
+                     "facing=east,shape=single":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_beige/sofa_single_beige",
+                                                      "y":  90
+                                                  },
+                     "facing=east,shape=left":  {
+                                                    "model":  "maniaccity:block/furniture/sofa_beige/sofa_left_beige",
+                                                    "y":  90
+                                                },
+                     "facing=east,shape=middle":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_beige/sofa_middle_beige",
+                                                      "y":  90
+                                                  },
+                     "facing=east,shape=right":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_beige/sofa_right_beige",
+                                                     "y":  90
+                                                 },
+                     "facing=south,shape=single":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_beige/sofa_single_beige",
+                                                       "y":  180
+                                                   },
+                     "facing=south,shape=left":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_beige/sofa_left_beige",
+                                                     "y":  180
+                                                 },
+                     "facing=south,shape=middle":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_beige/sofa_middle_beige",
+                                                       "y":  180
+                                                   },
+                     "facing=south,shape=right":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_beige/sofa_right_beige",
+                                                      "y":  180
+                                                  },
+                     "facing=west,shape=single":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_beige/sofa_single_beige",
+                                                      "y":  270
+                                                  },
+                     "facing=west,shape=left":  {
+                                                    "model":  "maniaccity:block/furniture/sofa_beige/sofa_left_beige",
+                                                    "y":  270
+                                                },
+                     "facing=west,shape=middle":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_beige/sofa_middle_beige",
+                                                      "y":  270
+                                                  },
+                     "facing=west,shape=right":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_beige/sofa_right_beige",
+                                                     "y":  270
+                                                 }
+                 }
+}

@@ -1,0 +1,61 @@
+{
+ "textures": {
+  "pole": "maniaccity:block/gang_flag_pole",
+  "cloth": "maniaccity:block/gang_flag_cloth",
+  "particle": "maniaccity:block/gang_flag_pole"
+ },
+ "elements": [
+  {
+   "from": [
+    7,
+    0,
+    7
+   ],
+   "to": [
+    9,
+    16,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#pole"
+    },
+    "south": {
+     "texture": "#pole"
+    },
+    "east": {
+     "texture": "#pole"
+    },
+    "west": {
+     "texture": "#pole"
+    },
+    "up": {
+     "texture": "#pole"
+    },
+    "down": {
+     "texture": "#pole"
+    }
+   }
+  },
+  {
+   "from": [
+    9,
+    8,
+    7.9
+   ],
+   "to": [
+    16,
+    15,
+    8.1
+   ],
+   "faces": {
+    "north": {
+     "texture": "#cloth"
+    },
+    "south": {
+     "texture": "#cloth"
+    }
+   }
+  }
+ ]
+}

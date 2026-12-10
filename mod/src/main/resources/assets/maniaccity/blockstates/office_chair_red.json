@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/office_chair_red/office_chair_red"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/office_chair_red/office_chair_red",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/office_chair_red/office_chair_red",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/office_chair_red/office_chair_red",
+                                         "y":  270
+                                     }
+                 }
+}

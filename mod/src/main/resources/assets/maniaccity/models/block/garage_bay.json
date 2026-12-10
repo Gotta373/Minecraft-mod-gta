@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "maniaccity:block/garage_bay_top",
+  "side": "maniaccity:block/garage_bay_side",
+  "bottom": "maniaccity:block/garage_bay_side",
+  "particle": "maniaccity:block/garage_bay_side"
+ }
+}

@@ -1,0 +1,5 @@
+{"variants":{
+"facing=north,half=upper":{"model":"maniaccity:block/atm"},"facing=east,half=upper":{"model":"maniaccity:block/atm","y":90},
+"facing=south,half=upper":{"model":"maniaccity:block/atm","y":180},"facing=west,half=upper":{"model":"maniaccity:block/atm","y":270},
+"facing=north,half=lower":{"model":"maniaccity:block/atm_base"},"facing=east,half=lower":{"model":"maniaccity:block/atm_base"},
+"facing=south,half=lower":{"model":"maniaccity:block/atm_base"},"facing=west,half=lower":{"model":"maniaccity:block/atm_base"}}}

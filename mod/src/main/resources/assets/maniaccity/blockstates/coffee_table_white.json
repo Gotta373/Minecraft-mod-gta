@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/coffee_table_white/coffee_table_white"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/coffee_table_white/coffee_table_white",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/coffee_table_white/coffee_table_white",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/coffee_table_white/coffee_table_white",
+                                         "y":  270
+                                     }
+                 }
+}

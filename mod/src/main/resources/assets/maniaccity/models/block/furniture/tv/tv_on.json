@@ -1,0 +1,6 @@
+{
+    "parent":  "maniaccity:block/furniture/template/tv",
+    "textures":  {
+                     "screen":  "maniaccity:block/furniture/screen_on"
+                 }
+}

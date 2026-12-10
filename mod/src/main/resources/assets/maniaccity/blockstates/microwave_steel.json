@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/microwave_steel/microwave_steel"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/microwave_steel/microwave_steel",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/microwave_steel/microwave_steel",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/microwave_steel/microwave_steel",
+                                         "y":  270
+                                     }
+                 }
+}

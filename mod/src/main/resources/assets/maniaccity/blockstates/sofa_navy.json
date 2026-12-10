@@ -1,0 +1,64 @@
+{
+    "variants":  {
+                     "facing=north,shape=single":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_navy/sofa_single_navy"
+                                                   },
+                     "facing=north,shape=left":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_navy/sofa_left_navy"
+                                                 },
+                     "facing=north,shape=middle":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_navy/sofa_middle_navy"
+                                                   },
+                     "facing=north,shape=right":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_navy/sofa_right_navy"
+                                                  },
+                     "facing=east,shape=single":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_navy/sofa_single_navy",
+                                                      "y":  90
+                                                  },
+                     "facing=east,shape=left":  {
+                                                    "model":  "maniaccity:block/furniture/sofa_navy/sofa_left_navy",
+                                                    "y":  90
+                                                },
+                     "facing=east,shape=middle":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_navy/sofa_middle_navy",
+                                                      "y":  90
+                                                  },
+                     "facing=east,shape=right":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_navy/sofa_right_navy",
+                                                     "y":  90
+                                                 },
+                     "facing=south,shape=single":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_navy/sofa_single_navy",
+                                                       "y":  180
+                                                   },
+                     "facing=south,shape=left":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_navy/sofa_left_navy",
+                                                     "y":  180
+                                                 },
+                     "facing=south,shape=middle":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_navy/sofa_middle_navy",
+                                                       "y":  180
+                                                   },
+                     "facing=south,shape=right":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_navy/sofa_right_navy",
+                                                      "y":  180
+                                                  },
+                     "facing=west,shape=single":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_navy/sofa_single_navy",
+                                                      "y":  270
+                                                  },
+                     "facing=west,shape=left":  {
+                                                    "model":  "maniaccity:block/furniture/sofa_navy/sofa_left_navy",
+                                                    "y":  270
+                                                },
+                     "facing=west,shape=middle":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_navy/sofa_middle_navy",
+                                                      "y":  270
+                                                  },
+                     "facing=west,shape=right":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_navy/sofa_right_navy",
+                                                     "y":  270
+                                                 }
+                 }
+}

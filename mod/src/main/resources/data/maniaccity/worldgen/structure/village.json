@@ -1,0 +1,7 @@
+{
+  "type": "maniaccity:village",
+  "biomes": "#maniaccity:has_city",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin"
+}

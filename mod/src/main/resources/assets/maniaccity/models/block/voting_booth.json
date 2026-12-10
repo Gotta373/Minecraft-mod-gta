@@ -1,0 +1,173 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "wood": "minecraft:block/spruce_planks",
+  "slot": "minecraft:block/black_concrete",
+  "pole": "minecraft:block/stripped_spruce_log",
+  "cloth": "minecraft:block/blue_wool",
+  "paper": "minecraft:block/white_wool",
+  "particle": "minecraft:block/spruce_planks"
+ },
+ "elements": [
+  {
+   "from": [
+    2,
+    0,
+    3
+   ],
+   "to": [
+    14,
+    11,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#wood"
+    },
+    "south": {
+     "texture": "#wood"
+    },
+    "east": {
+     "texture": "#wood"
+    },
+    "west": {
+     "texture": "#wood"
+    },
+    "up": {
+     "texture": "#wood"
+    },
+    "down": {
+     "texture": "#wood"
+    }
+   }
+  },
+  {
+   "from": [
+    5,
+    11,
+    7
+   ],
+   "to": [
+    11,
+    11.4,
+    9
+   ],
+   "faces": {
+    "north": {
+     "texture": "#slot"
+    },
+    "south": {
+     "texture": "#slot"
+    },
+    "east": {
+     "texture": "#slot"
+    },
+    "west": {
+     "texture": "#slot"
+    },
+    "up": {
+     "texture": "#slot"
+    },
+    "down": {
+     "texture": "#slot"
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    11,
+    4.5
+   ],
+   "to": [
+    6,
+    11.6,
+    8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#paper"
+    },
+    "south": {
+     "texture": "#paper"
+    },
+    "east": {
+     "texture": "#paper"
+    },
+    "west": {
+     "texture": "#paper"
+    },
+    "up": {
+     "texture": "#paper"
+    },
+    "down": {
+     "texture": "#paper"
+    }
+   }
+  },
+  {
+   "from": [
+    7.5,
+    11,
+    10
+   ],
+   "to": [
+    8.5,
+    16,
+    11
+   ],
+   "faces": {
+    "north": {
+     "texture": "#pole"
+    },
+    "south": {
+     "texture": "#pole"
+    },
+    "east": {
+     "texture": "#pole"
+    },
+    "west": {
+     "texture": "#pole"
+    },
+    "up": {
+     "texture": "#pole"
+    },
+    "down": {
+     "texture": "#pole"
+    }
+   }
+  },
+  {
+   "from": [
+    8.5,
+    12.5,
+    10.25
+   ],
+   "to": [
+    14,
+    15.5,
+    10.75
+   ],
+   "faces": {
+    "north": {
+     "texture": "#cloth"
+    },
+    "south": {
+     "texture": "#cloth"
+    },
+    "east": {
+     "texture": "#cloth"
+    },
+    "west": {
+     "texture": "#cloth"
+    },
+    "up": {
+     "texture": "#cloth"
+    },
+    "down": {
+     "texture": "#cloth"
+    }
+   }
+  }
+ ]
+}

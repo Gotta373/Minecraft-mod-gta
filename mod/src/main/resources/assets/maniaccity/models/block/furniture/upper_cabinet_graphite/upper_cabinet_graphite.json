@@ -1,0 +1,7 @@
+{
+    "parent":  "maniaccity:block/furniture/template/upper_cabinet",
+    "textures":  {
+                     "cab":  "maniaccity:block/furniture/cabinet_graphite",
+                     "top":  "maniaccity:block/furniture/counter_concrete"
+                 }
+}

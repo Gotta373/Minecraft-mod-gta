@@ -1,0 +1,31 @@
+{
+    "variants":  {
+                     "facing=north,half=lower":  {
+                                                     "model":  "maniaccity:block/furniture/wardrobe_walnut/wardrobe_walnut"
+                                                 },
+                     "facing=north,half=upper":  {
+                                                     "model":  "maniaccity:block/furniture/empty"
+                                                 },
+                     "facing=east,half=lower":  {
+                                                    "model":  "maniaccity:block/furniture/wardrobe_walnut/wardrobe_walnut",
+                                                    "y":  90
+                                                },
+                     "facing=east,half=upper":  {
+                                                    "model":  "maniaccity:block/furniture/empty"
+                                                },
+                     "facing=south,half=lower":  {
+                                                     "model":  "maniaccity:block/furniture/wardrobe_walnut/wardrobe_walnut",
+                                                     "y":  180
+                                                 },
+                     "facing=south,half=upper":  {
+                                                     "model":  "maniaccity:block/furniture/empty"
+                                                 },
+                     "facing=west,half=lower":  {
+                                                    "model":  "maniaccity:block/furniture/wardrobe_walnut/wardrobe_walnut",
+                                                    "y":  270
+                                                },
+                     "facing=west,half=upper":  {
+                                                    "model":  "maniaccity:block/furniture/empty"
+                                                }
+                 }
+}

@@ -1,0 +1,244 @@
+{
+    "variants":  {
+                     "facing=north,open=false,shape=single,top=false":  {
+                                                                            "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_closed_notop_gray"
+                                                                        },
+                     "facing=north,open=false,shape=single,top=true":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_closed_top_gray"
+                                                                       },
+                     "facing=north,open=true,shape=single,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_open_notop_gray"
+                                                                       },
+                     "facing=north,open=true,shape=single,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_open_top_gray"
+                                                                      },
+                     "facing=north,open=false,shape=left,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_closed_notop_gray"
+                                                                      },
+                     "facing=north,open=false,shape=left,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_closed_top_gray"
+                                                                     },
+                     "facing=north,open=true,shape=left,top=false":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_open_notop_gray"
+                                                                     },
+                     "facing=north,open=true,shape=left,top=true":  {
+                                                                        "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_open_top_gray"
+                                                                    },
+                     "facing=north,open=false,shape=middle,top=false":  {
+                                                                            "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_closed_notop_gray"
+                                                                        },
+                     "facing=north,open=false,shape=middle,top=true":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_closed_top_gray"
+                                                                       },
+                     "facing=north,open=true,shape=middle,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_open_notop_gray"
+                                                                       },
+                     "facing=north,open=true,shape=middle,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_open_top_gray"
+                                                                      },
+                     "facing=north,open=false,shape=right,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_closed_notop_gray"
+                                                                       },
+                     "facing=north,open=false,shape=right,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_closed_top_gray"
+                                                                      },
+                     "facing=north,open=true,shape=right,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_open_notop_gray"
+                                                                      },
+                     "facing=north,open=true,shape=right,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_open_top_gray"
+                                                                     },
+                     "facing=east,open=false,shape=single,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_closed_notop_gray",
+                                                                           "y":  90
+                                                                       },
+                     "facing=east,open=false,shape=single,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_closed_top_gray",
+                                                                          "y":  90
+                                                                      },
+                     "facing=east,open=true,shape=single,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_open_notop_gray",
+                                                                          "y":  90
+                                                                      },
+                     "facing=east,open=true,shape=single,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_open_top_gray",
+                                                                         "y":  90
+                                                                     },
+                     "facing=east,open=false,shape=left,top=false":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_closed_notop_gray",
+                                                                         "y":  90
+                                                                     },
+                     "facing=east,open=false,shape=left,top=true":  {
+                                                                        "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_closed_top_gray",
+                                                                        "y":  90
+                                                                    },
+                     "facing=east,open=true,shape=left,top=false":  {
+                                                                        "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_open_notop_gray",
+                                                                        "y":  90
+                                                                    },
+                     "facing=east,open=true,shape=left,top=true":  {
+                                                                       "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_open_top_gray",
+                                                                       "y":  90
+                                                                   },
+                     "facing=east,open=false,shape=middle,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_closed_notop_gray",
+                                                                           "y":  90
+                                                                       },
+                     "facing=east,open=false,shape=middle,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_closed_top_gray",
+                                                                          "y":  90
+                                                                      },
+                     "facing=east,open=true,shape=middle,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_open_notop_gray",
+                                                                          "y":  90
+                                                                      },
+                     "facing=east,open=true,shape=middle,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_open_top_gray",
+                                                                         "y":  90
+                                                                     },
+                     "facing=east,open=false,shape=right,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_closed_notop_gray",
+                                                                          "y":  90
+                                                                      },
+                     "facing=east,open=false,shape=right,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_closed_top_gray",
+                                                                         "y":  90
+                                                                     },
+                     "facing=east,open=true,shape=right,top=false":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_open_notop_gray",
+                                                                         "y":  90
+                                                                     },
+                     "facing=east,open=true,shape=right,top=true":  {
+                                                                        "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_open_top_gray",
+                                                                        "y":  90
+                                                                    },
+                     "facing=south,open=false,shape=single,top=false":  {
+                                                                            "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_closed_notop_gray",
+                                                                            "y":  180
+                                                                        },
+                     "facing=south,open=false,shape=single,top=true":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_closed_top_gray",
+                                                                           "y":  180
+                                                                       },
+                     "facing=south,open=true,shape=single,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_open_notop_gray",
+                                                                           "y":  180
+                                                                       },
+                     "facing=south,open=true,shape=single,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_open_top_gray",
+                                                                          "y":  180
+                                                                      },
+                     "facing=south,open=false,shape=left,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_closed_notop_gray",
+                                                                          "y":  180
+                                                                      },
+                     "facing=south,open=false,shape=left,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_closed_top_gray",
+                                                                         "y":  180
+                                                                     },
+                     "facing=south,open=true,shape=left,top=false":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_open_notop_gray",
+                                                                         "y":  180
+                                                                     },
+                     "facing=south,open=true,shape=left,top=true":  {
+                                                                        "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_open_top_gray",
+                                                                        "y":  180
+                                                                    },
+                     "facing=south,open=false,shape=middle,top=false":  {
+                                                                            "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_closed_notop_gray",
+                                                                            "y":  180
+                                                                        },
+                     "facing=south,open=false,shape=middle,top=true":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_closed_top_gray",
+                                                                           "y":  180
+                                                                       },
+                     "facing=south,open=true,shape=middle,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_open_notop_gray",
+                                                                           "y":  180
+                                                                       },
+                     "facing=south,open=true,shape=middle,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_open_top_gray",
+                                                                          "y":  180
+                                                                      },
+                     "facing=south,open=false,shape=right,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_closed_notop_gray",
+                                                                           "y":  180
+                                                                       },
+                     "facing=south,open=false,shape=right,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_closed_top_gray",
+                                                                          "y":  180
+                                                                      },
+                     "facing=south,open=true,shape=right,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_open_notop_gray",
+                                                                          "y":  180
+                                                                      },
+                     "facing=south,open=true,shape=right,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_open_top_gray",
+                                                                         "y":  180
+                                                                     },
+                     "facing=west,open=false,shape=single,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_closed_notop_gray",
+                                                                           "y":  270
+                                                                       },
+                     "facing=west,open=false,shape=single,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_closed_top_gray",
+                                                                          "y":  270
+                                                                      },
+                     "facing=west,open=true,shape=single,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_open_notop_gray",
+                                                                          "y":  270
+                                                                      },
+                     "facing=west,open=true,shape=single,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_single_open_top_gray",
+                                                                         "y":  270
+                                                                     },
+                     "facing=west,open=false,shape=left,top=false":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_closed_notop_gray",
+                                                                         "y":  270
+                                                                     },
+                     "facing=west,open=false,shape=left,top=true":  {
+                                                                        "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_closed_top_gray",
+                                                                        "y":  270
+                                                                    },
+                     "facing=west,open=true,shape=left,top=false":  {
+                                                                        "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_open_notop_gray",
+                                                                        "y":  270
+                                                                    },
+                     "facing=west,open=true,shape=left,top=true":  {
+                                                                       "model":  "maniaccity:block/furniture/curtain_gray/curtain_left_open_top_gray",
+                                                                       "y":  270
+                                                                   },
+                     "facing=west,open=false,shape=middle,top=false":  {
+                                                                           "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_closed_notop_gray",
+                                                                           "y":  270
+                                                                       },
+                     "facing=west,open=false,shape=middle,top=true":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_closed_top_gray",
+                                                                          "y":  270
+                                                                      },
+                     "facing=west,open=true,shape=middle,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_open_notop_gray",
+                                                                          "y":  270
+                                                                      },
+                     "facing=west,open=true,shape=middle,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_middle_open_top_gray",
+                                                                         "y":  270
+                                                                     },
+                     "facing=west,open=false,shape=right,top=false":  {
+                                                                          "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_closed_notop_gray",
+                                                                          "y":  270
+                                                                      },
+                     "facing=west,open=false,shape=right,top=true":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_closed_top_gray",
+                                                                         "y":  270
+                                                                     },
+                     "facing=west,open=true,shape=right,top=false":  {
+                                                                         "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_open_notop_gray",
+                                                                         "y":  270
+                                                                     },
+                     "facing=west,open=true,shape=right,top=true":  {
+                                                                        "model":  "maniaccity:block/furniture/curtain_gray/curtain_right_open_top_gray",
+                                                                        "y":  270
+                                                                    }
+                 }
+}

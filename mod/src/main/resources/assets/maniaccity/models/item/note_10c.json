@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/generated","textures":{"layer0":"maniaccity:item/note_10c"},"overrides":[{"predicate":{"maniaccity:print":1},"model":"maniaccity:item/note_10c_b"}]}

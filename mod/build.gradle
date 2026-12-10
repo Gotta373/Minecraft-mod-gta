@@ -1,0 +1,185 @@
+plugins {
+    id 'eclipse'
+    id 'idea'
+    id 'maven-publish'
+    id 'net.minecraftforge.gradle' version '[6.0,6.2)'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+def cockpitCheck = providers.gradleProperty('cockpitCheck').isPresent()
+def transitCheck = providers.gradleProperty('transitCheck').isPresent()
+def streetSnapshot = providers.gradleProperty('streetSnapshot')
+def streetCheck = streetSnapshot.isPresent()
+def tripSnapshot = providers.gradleProperty('roadTripSnapshot')
+def bench = providers.gradleProperty('cityLifeBench').isPresent()
+def gameTests = providers.gradleProperty('cityLifeTests').isPresent()
+if (!tripSnapshot.isPresent() && (gameTests || bench)) {
+    layout.buildDirectory.set(file(bench ? 'build/citylife-bench' : 'build/citylife-tests'))
+}
+if (tripSnapshot.isPresent()) {
+    layout.buildDirectory.set(file('build/road-trip'))
+    sourceSets.main.java.srcDir 'src/roadtrip/java'
+    sourceSets.main.resources.srcDir 'src/gametest/resources'
+}
+if (cockpitCheck) {
+    layout.buildDirectory.set(file('build/cockpit-check'))
+    sourceSets.main.java.srcDir 'src/clientcheck/java'
+}
+if (transitCheck) {
+    layout.buildDirectory.set(file('build/transit-check'))
+    sourceSets.main.java.srcDir 'src/transitcheck/java'
+}
+if (streetCheck) {
+    layout.buildDirectory.set(file('build/street-check'))
+    sourceSets.main.java.srcDir 'src/streetcheck/java'
+}
+// Pin both outputs: ForgeGradle can otherwise pick up stale GameTest classes and structures from build/.
+def verification = tripSnapshot.isPresent() || cockpitCheck || transitCheck || streetCheck || gameTests || bench
+def compiled = verification ? layout.buildDirectory.get().asFile : file('build/production')
+def mainClasses = new File(compiled, 'classes/java/main')
+def mainResources = new File(compiled, 'resources/main')
+sourceSets.main.java.destinationDirectory.set(mainClasses)
+sourceSets.main.output.resourcesDir = mainResources
+tasks.named('compileJava', JavaCompile).configure { destinationDirectory.set(mainClasses) }
+tasks.named('processResources', ProcessResources).configure { destinationDir = mainResources }
+def checkRun = file(streetCheck ? 'build/street-check/run' : transitCheck ? 'build/transit-check/run' : 'build/cockpit-check/run')
+
+minecraft {
+    mappings channel: 'official', version: minecraft_version
+    copyIdeResources = true
+
+    runs {
+        configureEach {
+            workingDirectory project.file('run')
+            property 'forge.logging.markers', 'REGISTRIES'
+            property 'forge.logging.console.level', 'debug'
+            mods {
+                "${mod_id}" {
+                    source sourceSets.main
+                }
+            }
+        }
+        client {
+            property 'forge.enabledGameTestNamespaces', mod_id
+            if (cockpitCheck || transitCheck || streetCheck) {
+                workingDirectory checkRun
+                args '--width', '1000', '--height', '680'
+                jvmArg '-Xmx3G'
+            }
+        }
+        server {
+            property 'forge.enabledGameTestNamespaces', mod_id
+            args '--nogui'
+        }
+        gameTestServer {
+            workingDirectory project.file(tripSnapshot.isPresent() ? 'build/road-trip/run' : 'build/citylife-gametest')
+            property 'forge.enabledGameTestNamespaces', mod_id
+            jvmArg '-Xmx4G'
+        }
+        data {
+            workingDirectory project.file('run-data')
+            args '--mod', mod_id, '--all', '--output', file('src/generated/resources/'), '--existing', file('src/main/resources/')
+        }
+    }
+}
+
+if (cockpitCheck || transitCheck || streetCheck) tasks.matching { it.name == 'runClient' }.configureEach {
+    doFirst {
+        def dir = checkRun
+        dir.mkdirs()
+        if (streetCheck) {
+            def src=file(streetSnapshot.get()), copy=new File(dir,'saves/greyford-copy')
+            if (!new File(src,'data/maniaccity_transit_stops.dat').isFile() || src.canonicalFile==copy.canonicalFile)
+                throw new GradleException('Expected the 0.14.0 street playtest save as input')
+            project.delete(copy)
+            project.copy { from src; into copy; exclude 'session.lock' }
+            ['street-result.txt','greyford-windshield.png','greyford-platform.png','greyford-hall.png','stop-12.png','roundabout.png','greyford-market.png','greyford-pond.png','greyford-atm.png'].each { project.delete(new File(dir,it)) }
+        }
+        if (transitCheck) ['ride-result.txt','cruise-diagnostics.txt','city-boarding.png','city-seat.png','ticket-office.png','coach-window.png'].each { project.delete(new File(dir,it)) }
+        new File(dir, 'options.txt').text = 'version:3465\nlang:ru_ru\nonboardAccessibility:false\ntutorialStep:none\npauseOnLostFocus:false\nrenderDistance:8\nsimulationDistance:5\nguiScale:2\nsoundCategory_master:0.0\n'
+    }
+}
+
+sourceSets.main.resources { srcDir 'src/generated/resources' }
+if(tripSnapshot.isPresent()) tasks.matching { it.name=='runGameTestServer' }.configureEach {
+    doFirst {
+        def dir=file('build/road-trip/run'), world=new File(dir,'drive-copy')
+        def src=file(tripSnapshot.get())
+        if (!new File(src,'data/maniaccity_highways.dat').isFile()) throw new GradleException('Expected a save containing village roads')
+        project.delete(world)
+        project.copy {
+            from src; into world
+            include 'region/**', 'poi/**', 'data/maniaccity_highways.dat', 'data/maniaccity_city.dat'
+        }
+        new File(dir,'server.properties').text="level-name=drive-copy\nlevel-type=minecraft:normal\nlevel-seed=${providers.gradleProperty('roadTripSeed').get()}\ngenerate-structures=true\nview-distance=5\nsimulation-distance=4\n"
+    }
+}
+// Opt-in fixtures: included in the dev GameTest run, never needed in the release JAR.
+if (bench || gameTests) {
+    sourceSets.main.java.srcDir bench ? 'src/benchmark/java' : 'src/gametest/java'
+    def testClass = providers.gradleProperty('cityLifeTestClass').orNull
+    if (gameTests && testClass) {
+        sourceSets.main.java.exclude { f -> f.name.endsWith('Tests.java') && f.name != "${testClass}.java" }
+    }
+    sourceSets.main.resources.srcDir 'src/gametest/resources'
+    tasks.matching { it.name == 'runGameTestServer' }.configureEach {
+        doFirst {
+            def dir = file('build/citylife-gametest')
+            // A failed test can leave a live road order in SavedData. Each run owns a fresh fixture world.
+            project.delete(new File(dir, 'citylife-fixture'))
+            project.copy { from 'src/gametest/fixture'; into dir }
+        }
+    }
+}
+
+dependencies {
+    minecraft "net.minecraftforge:forge:${minecraft_version}-${forge_version}"
+}
+
+tasks.named('processResources', ProcessResources).configure {
+    var replaceProperties = [
+        minecraft_version      : minecraft_version,
+        minecraft_version_range: minecraft_version_range,
+        forge_version          : forge_version,
+        forge_version_range    : forge_version_range,
+        loader_version_range   : loader_version_range,
+        mod_id                 : mod_id,
+        mod_name               : mod_name,
+        mod_license            : mod_license,
+        mod_version            : mod_version,
+        mod_authors            : mod_authors,
+        mod_description        : mod_description,
+    ]
+    inputs.properties replaceProperties
+
+    filesMatching(['META-INF/mods.toml', 'pack.mcmeta']) {
+        expand replaceProperties + [project: project]
+    }
+}
+
+tasks.named('jar', Jar).configure {
+    manifest {
+        attributes([
+            'Specification-Title'     : mod_id,
+            'Specification-Vendor'    : mod_authors,
+            'Specification-Version'   : '1',
+            'Implementation-Title'    : project.name,
+            'Implementation-Version'  : project.jar.archiveVersion,
+            'Implementation-Vendor'   : mod_authors,
+            'Implementation-Timestamp': new Date().format("yyyy-MM-dd'T'HH:mm:ssZ")
+        ])
+    }
+    finalizedBy 'reobfJar'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

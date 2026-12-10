@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "maniaccity:village",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 56,
+    "separation": 26,
+    "salt": 10387312
+  }
+}

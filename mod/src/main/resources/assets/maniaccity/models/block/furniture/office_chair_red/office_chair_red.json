@@ -1,0 +1,7 @@
+{
+    "parent":  "maniaccity:block/furniture/template/office_chair",
+    "textures":  {
+                     "cushion":  "maniaccity:block/furniture/cushion_red",
+                     "fabric":  "maniaccity:block/furniture/fabric_red"
+                 }
+}

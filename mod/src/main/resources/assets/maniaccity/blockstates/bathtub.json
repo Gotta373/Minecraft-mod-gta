@@ -1,0 +1,31 @@
+{
+    "variants":  {
+                     "facing=north,part=foot":  {
+                                                    "model":  "maniaccity:block/furniture/bathtub/bathtub"
+                                                },
+                     "facing=north,part=head":  {
+                                                    "model":  "maniaccity:block/furniture/empty"
+                                                },
+                     "facing=east,part=foot":  {
+                                                   "model":  "maniaccity:block/furniture/bathtub/bathtub",
+                                                   "y":  90
+                                               },
+                     "facing=east,part=head":  {
+                                                   "model":  "maniaccity:block/furniture/empty"
+                                               },
+                     "facing=south,part=foot":  {
+                                                    "model":  "maniaccity:block/furniture/bathtub/bathtub",
+                                                    "y":  180
+                                                },
+                     "facing=south,part=head":  {
+                                                    "model":  "maniaccity:block/furniture/empty"
+                                                },
+                     "facing=west,part=foot":  {
+                                                   "model":  "maniaccity:block/furniture/bathtub/bathtub",
+                                                   "y":  270
+                                               },
+                     "facing=west,part=head":  {
+                                                   "model":  "maniaccity:block/furniture/empty"
+                                               }
+                 }
+}

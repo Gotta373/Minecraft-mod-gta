@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": { "end": "maniaccity:block/payphone_top", "side": "maniaccity:block/payphone_side" }
+}

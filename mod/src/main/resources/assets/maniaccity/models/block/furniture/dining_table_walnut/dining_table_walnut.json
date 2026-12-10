@@ -1,0 +1,7 @@
+{
+    "parent":  "maniaccity:block/furniture/template/dining_table",
+    "textures":  {
+                     "cushion":  "maniaccity:block/furniture/cushion_green",
+                     "wood":  "maniaccity:block/furniture/wood_walnut"
+                 }
+}

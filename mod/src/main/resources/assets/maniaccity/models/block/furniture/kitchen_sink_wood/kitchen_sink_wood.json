@@ -1,0 +1,7 @@
+{
+    "parent":  "maniaccity:block/furniture/template/kitchen_sink",
+    "textures":  {
+                     "cab":  "maniaccity:block/furniture/cabinet_wood",
+                     "top":  "maniaccity:block/furniture/counter_granite"
+                 }
+}

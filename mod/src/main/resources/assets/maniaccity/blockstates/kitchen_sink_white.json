@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/kitchen_sink_white/kitchen_sink_white"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/kitchen_sink_white/kitchen_sink_white",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/kitchen_sink_white/kitchen_sink_white",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/kitchen_sink_white/kitchen_sink_white",
+                                         "y":  270
+                                     }
+                 }
+}

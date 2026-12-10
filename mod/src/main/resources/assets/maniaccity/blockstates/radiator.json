@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/radiator/radiator"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/radiator/radiator",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/radiator/radiator",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/radiator/radiator",
+                                         "y":  270
+                                     }
+                 }
+}

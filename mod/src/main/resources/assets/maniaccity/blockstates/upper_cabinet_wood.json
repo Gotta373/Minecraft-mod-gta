@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/upper_cabinet_wood/upper_cabinet_wood"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/upper_cabinet_wood/upper_cabinet_wood",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/upper_cabinet_wood/upper_cabinet_wood",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/upper_cabinet_wood/upper_cabinet_wood",
+                                         "y":  270
+                                     }
+                 }
+}

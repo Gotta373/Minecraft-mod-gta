@@ -1,0 +1,64 @@
+{
+    "variants":  {
+                     "facing=north,shape=single":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_single_brown_leather"
+                                                   },
+                     "facing=north,shape=left":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_left_brown_leather"
+                                                 },
+                     "facing=north,shape=middle":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_middle_brown_leather"
+                                                   },
+                     "facing=north,shape=right":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_right_brown_leather"
+                                                  },
+                     "facing=east,shape=single":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_single_brown_leather",
+                                                      "y":  90
+                                                  },
+                     "facing=east,shape=left":  {
+                                                    "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_left_brown_leather",
+                                                    "y":  90
+                                                },
+                     "facing=east,shape=middle":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_middle_brown_leather",
+                                                      "y":  90
+                                                  },
+                     "facing=east,shape=right":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_right_brown_leather",
+                                                     "y":  90
+                                                 },
+                     "facing=south,shape=single":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_single_brown_leather",
+                                                       "y":  180
+                                                   },
+                     "facing=south,shape=left":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_left_brown_leather",
+                                                     "y":  180
+                                                 },
+                     "facing=south,shape=middle":  {
+                                                       "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_middle_brown_leather",
+                                                       "y":  180
+                                                   },
+                     "facing=south,shape=right":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_right_brown_leather",
+                                                      "y":  180
+                                                  },
+                     "facing=west,shape=single":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_single_brown_leather",
+                                                      "y":  270
+                                                  },
+                     "facing=west,shape=left":  {
+                                                    "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_left_brown_leather",
+                                                    "y":  270
+                                                },
+                     "facing=west,shape=middle":  {
+                                                      "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_middle_brown_leather",
+                                                      "y":  270
+                                                  },
+                     "facing=west,shape=right":  {
+                                                     "model":  "maniaccity:block/furniture/sofa_brown_leather/sofa_right_brown_leather",
+                                                     "y":  270
+                                                 }
+                 }
+}

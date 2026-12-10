@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "maniaccity:item/kevlar_vest",
+    "layer1": "maniaccity:item/kevlar_vest_overlay"
+  }
+}

@@ -1,0 +1,6 @@
+{
+    "parent":  "maniaccity:block/furniture/template/curtain_right_closed_top",
+    "textures":  {
+                     "fabric":  "maniaccity:block/furniture/curtain_navy"
+                 }
+}

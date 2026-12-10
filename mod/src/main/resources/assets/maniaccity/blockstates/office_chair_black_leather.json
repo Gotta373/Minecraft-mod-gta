@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/office_chair_black_leather/office_chair_black_leather"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/office_chair_black_leather/office_chair_black_leather",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/office_chair_black_leather/office_chair_black_leather",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/office_chair_black_leather/office_chair_black_leather",
+                                         "y":  270
+                                     }
+                 }
+}

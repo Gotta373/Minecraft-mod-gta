@@ -1,0 +1,7 @@
+{
+    "parent":  "maniaccity:block/furniture/template/sofa_single",
+    "textures":  {
+                     "cushion":  "maniaccity:block/furniture/cushion_navy",
+                     "fabric":  "maniaccity:block/furniture/fabric_navy"
+                 }
+}

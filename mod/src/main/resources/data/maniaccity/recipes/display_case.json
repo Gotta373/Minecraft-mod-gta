@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "misc",
+ "pattern": [
+  "GGG",
+  "G G",
+  "WWW"
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:glass"
+  },
+  "W": {
+   "item": "minecraft:oak_planks"
+  }
+ },
+ "result": {
+  "item": "maniaccity:display_case",
+  "count": 1
+ }
+}

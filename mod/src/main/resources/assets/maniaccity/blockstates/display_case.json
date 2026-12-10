@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "kind=0,looted=false": {
+   "model": "maniaccity:block/display_case_0"
+  },
+  "kind=0,looted=true": {
+   "model": "maniaccity:block/display_case_empty"
+  },
+  "kind=1,looted=false": {
+   "model": "maniaccity:block/display_case_1"
+  },
+  "kind=1,looted=true": {
+   "model": "maniaccity:block/display_case_empty"
+  },
+  "kind=2,looted=false": {
+   "model": "maniaccity:block/display_case_2"
+  },
+  "kind=2,looted=true": {
+   "model": "maniaccity:block/display_case_empty"
+  },
+  "kind=3,looted=false": {
+   "model": "maniaccity:block/display_case_3"
+  },
+  "kind=3,looted=true": {
+   "model": "maniaccity:block/display_case_empty"
+  }
+ }
+}

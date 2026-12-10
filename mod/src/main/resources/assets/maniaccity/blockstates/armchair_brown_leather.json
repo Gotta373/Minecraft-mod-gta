@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/armchair_brown_leather/armchair_brown_leather"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/armchair_brown_leather/armchair_brown_leather",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/armchair_brown_leather/armchair_brown_leather",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/armchair_brown_leather/armchair_brown_leather",
+                                         "y":  270
+                                     }
+                 }
+}

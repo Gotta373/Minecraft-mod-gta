@@ -1,0 +1,7 @@
+{
+    "parent":  "maniaccity:block/furniture/template/armchair",
+    "textures":  {
+                     "cushion":  "maniaccity:block/furniture/cushion_gray",
+                     "fabric":  "maniaccity:block/furniture/fabric_gray"
+                 }
+}

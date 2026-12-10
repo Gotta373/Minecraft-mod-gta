@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/table_lamp/table_lamp"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/table_lamp/table_lamp",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/table_lamp/table_lamp",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/table_lamp/table_lamp",
+                                         "y":  270
+                                     }
+                 }
+}

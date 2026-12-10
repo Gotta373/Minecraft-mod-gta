@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","category":"misc","pattern":["N ","IN"],
+ "key":{"I":{"item":"minecraft:iron_ingot"},"N":{"item":"minecraft:iron_nugget"}},
+ "result":{"item":"maniaccity:lockpick","count":2}}

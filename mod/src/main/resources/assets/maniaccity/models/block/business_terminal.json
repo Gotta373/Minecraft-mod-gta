@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "maniaccity:block/business_terminal_top",
+    "bottom": "maniaccity:block/business_terminal_bottom",
+    "side": "maniaccity:block/business_terminal_side"
+  }
+}

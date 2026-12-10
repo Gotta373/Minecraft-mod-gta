@@ -1,0 +1,6 @@
+{
+    "parent":  "maniaccity:block/furniture/template/fridge",
+    "textures":  {
+                     "body":  "maniaccity:block/furniture/enamel_black"
+                 }
+}

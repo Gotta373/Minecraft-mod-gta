@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/armchair_navy/armchair_navy"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/armchair_navy/armchair_navy",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/armchair_navy/armchair_navy",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/armchair_navy/armchair_navy",
+                                         "y":  270
+                                     }
+                 }
+}

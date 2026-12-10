@@ -1,0 +1,6 @@
+{
+    "parent":  "maniaccity:block/furniture/template/computer",
+    "textures":  {
+                     "screen":  "maniaccity:block/furniture/screen_pc"
+                 }
+}

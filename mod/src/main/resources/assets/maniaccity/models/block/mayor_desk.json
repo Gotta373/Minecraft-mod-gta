@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "maniaccity:block/mayor_desk_top",
+    "bottom": "maniaccity:block/mayor_desk_bottom",
+    "side": "maniaccity:block/mayor_desk_side"
+  }
+}

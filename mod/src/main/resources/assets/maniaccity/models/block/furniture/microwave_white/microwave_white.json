@@ -1,0 +1,6 @@
+{
+    "parent":  "maniaccity:block/furniture/template/microwave",
+    "textures":  {
+                     "body":  "maniaccity:block/furniture/enamel_white"
+                 }
+}

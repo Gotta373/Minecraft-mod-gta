@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/tv_stand_oak/tv_stand_oak"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/tv_stand_oak/tv_stand_oak",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/tv_stand_oak/tv_stand_oak",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/tv_stand_oak/tv_stand_oak",
+                                         "y":  270
+                                     }
+                 }
+}

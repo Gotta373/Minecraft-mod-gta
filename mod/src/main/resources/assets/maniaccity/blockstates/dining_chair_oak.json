@@ -1,0 +1,19 @@
+{
+    "variants":  {
+                     "facing=north":  {
+                                          "model":  "maniaccity:block/furniture/dining_chair_oak/dining_chair_oak"
+                                      },
+                     "facing=east":  {
+                                         "model":  "maniaccity:block/furniture/dining_chair_oak/dining_chair_oak",
+                                         "y":  90
+                                     },
+                     "facing=south":  {
+                                          "model":  "maniaccity:block/furniture/dining_chair_oak/dining_chair_oak",
+                                          "y":  180
+                                      },
+                     "facing=west":  {
+                                         "model":  "maniaccity:block/furniture/dining_chair_oak/dining_chair_oak",
+                                         "y":  270
+                                     }
+                 }
+}

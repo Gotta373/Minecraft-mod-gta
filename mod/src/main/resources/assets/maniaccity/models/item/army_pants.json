@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "maniaccity:item/army_pants",
+  "layer1": "maniaccity:item/army_pants_overlay"
+ }
+}

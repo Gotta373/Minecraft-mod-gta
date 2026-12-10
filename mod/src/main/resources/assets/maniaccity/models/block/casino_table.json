@@ -1,0 +1,9 @@
+{
+ "parent": "minecraft:block/cube_bottom_top",
+ "textures": {
+  "top": "maniaccity:block/casino_table_top",
+  "side": "maniaccity:block/casino_table_side",
+  "bottom": "maniaccity:block/casino_table_side",
+  "particle": "maniaccity:block/casino_table_side"
+ }
+}
